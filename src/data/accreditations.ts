@@ -48,7 +48,7 @@ export const accreditationCopy: Record<
     footerReference: "Officially registered for graphic design practice in Saudi Arabia.",
     closingTitle: "Professional practice, documented with care.",
     closingBody:
-      "These accreditations support Noor’s independent design practice and can be reviewed through the privacy-safe certificate copies.",
+      "These accreditations support Noor’s design practice and can be reviewed through the privacy-safe certificate copies.",
     openHint: "The certificate opens in a new tab.",
   },
   ar: {
@@ -61,7 +61,7 @@ export const accreditationCopy: Record<
     credibilityBody: "وثيقة عمل حر وشهادة أسرة منتجة",
     footerReference: "مسجلة رسميًا لممارسة نشاط التصميم الجرافيكي في المملكة العربية السعودية.",
     closingTitle: "ممارسة مهنية موثقة بعناية.",
-    closingBody: "تدعم هذه الاعتمادات ممارسة نور المستقلة في التصميم، ويمكن مراجعتها من خلال نسخ آمنة للعرض.",
+    closingBody: "تدعم هذه الاعتمادات ممارسة نور في التصميم، ويمكن مراجعتها من خلال نسخ آمنة للعرض.",
     openHint: "تفتح الشهادة في تبويب جديد.",
   },
 };

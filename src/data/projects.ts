@@ -352,8 +352,8 @@ export const projects: Project[] = [
       ar: "مفهوم لتغليف إصدار محدود يعيد تقديم ريد بُل من خلال نظام بصري مستوحى من أبطال مارفل، يجمع بين طاقة الشخصيات والألوان الجريئة وتصاميم علب قابلة للاقتناء.",
     },
     fullDescription: {
-      en: "RED BULL × MARVEL is an independent limited-edition packaging concept exploring a superhero crossover through Red Bull relogo work, collectible can variations, bold comic color, and promotional packaging visuals.",
-      ar: "ريد بُل × مارفل مفهوم مستقل لتغليف إصدار محدود يستكشف تقاطعاً بصرياً مستوحى من الأبطال الخارقين عبر تجربة إعادة شعار ريد بُل، تصاميم علب قابلة للاقتناء، ألوان قصص مصورة جريئة، ومرئيات ترويجية للتغليف.",
+      en: "RED BULL × MARVEL is a limited-edition packaging concept exploring a superhero crossover through Red Bull relogo work, collectible can variations, bold comic color, and promotional packaging visuals.",
+      ar: "ريد بُل × مارفل مفهوم لتغليف إصدار محدود يستكشف تقاطعاً بصرياً مستوحى من الأبطال الخارقين عبر تجربة إعادة شعار ريد بُل، تصاميم علب قابلة للاقتناء، ألوان قصص مصورة جريئة، ومرئيات ترويجية للتغليف.",
     },
     services: ["packagingDesign", "brandIdentity", "graphicDesign", "creativeDirection"],
     credits: officialPortfolioCredits,
@@ -417,8 +417,8 @@ export const projects: Project[] = [
       ar: "نظام علب قابلة للاقتناء مبني على طاقة الأبطال، إيقاع القصص المصورة، والألوان الجريئة.",
     },
     legalNote: {
-      en: "Independent design concept created for portfolio presentation. Red Bull and Marvel trademarks belong to their respective owners.",
-      ar: "مفهوم تصميم مستقل أُعد للعرض ضمن ملف الأعمال. تعود العلامات التجارية لريد بُل ومارفل إلى مالكيها.",
+      en: "Design concept created for portfolio presentation. Red Bull and Marvel trademarks belong to their respective owners.",
+      ar: "مفهوم تصميم أُعد للعرض ضمن ملف الأعمال. تعود العلامات التجارية لريد بُل ومارفل إلى مالكيها.",
     },
   },
   {
@@ -504,8 +504,8 @@ export const projects: Project[] = [
       ar: "ليست كل الحلوى حلوى.",
     },
     legalNote: {
-      en: "Independent awareness campaign concept created for portfolio presentation. Among Us-related visual references belong to their respective owners.",
-      ar: "مفهوم حملة توعوية مستقل أُعد للعرض ضمن ملف الأعمال. تعود العناصر البصرية المرتبطة بلعبة Among Us إلى مالكيها.",
+      en: "Awareness campaign concept created for portfolio presentation. Among Us-related visual references belong to their respective owners.",
+      ar: "مفهوم حملة توعوية أُعد للعرض ضمن ملف الأعمال. تعود العناصر البصرية المرتبطة بلعبة Among Us إلى مالكيها.",
     },
   },
   {

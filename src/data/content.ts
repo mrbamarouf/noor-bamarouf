@@ -67,7 +67,7 @@ export const copy = {
       descriptor: "Graphic Designer",
     },
     hero: {
-      descriptor: "Independent graphic designer",
+      descriptor: "GRAPHIC DESIGNER",
       edition: "Identity, print, packaging, editorial",
       materialNote: "Thoughtful systems, tactile detail",
       studioNote: "Visual identities shaped for print, packaging, editorial, and social moments.",
@@ -123,7 +123,7 @@ export const copy = {
     ecosystem: {
       label: "Visit BAMAROUF STUDIO",
       name: "BAMAROUF STUDIO",
-      footerLine: "AN INDEPENDENT WORLD OF BAMAROUF STUDIO",
+      footerLine: "A WORLD OF BAMAROUF STUDIO",
     },
     services: {
       brandIdentity: {
@@ -231,7 +231,7 @@ export const copy = {
       descriptor: "مصممة جرافيك",
     },
     hero: {
-      descriptor: "مصممة جرافيك مستقلة",
+      descriptor: "GRAPHIC DESIGNER",
       edition: "هوية بصرية، مطبوعات، تغليف، وتصميم تحريري",
       materialNote: "أنظمة بصرية مدروسة وتفاصيل ملموسة",
       studioNote: "هويات بصرية تصاغ للمطبوعات والتغليف والتحرير والحضور الاجتماعي.",
@@ -287,7 +287,7 @@ export const copy = {
     ecosystem: {
       label: "زيارة بامعروف استديو",
       name: "بامعروف استديو",
-      footerLine: "عالم مستقل ضمن بامعروف استديو",
+      footerLine: "عالم ضمن بامعروف استديو",
     },
     services: {
       brandIdentity: {
@@ -296,7 +296,7 @@ export const copy = {
       },
       logoDesign: {
         title: "تصميم الشعار",
-        description: "شعارات وعلامات نصية مركزة تعمل كمعرّفات مستقلة وواضحة.",
+        description: "شعارات وعلامات نصية مركزة تعمل كمعرّفات واضحة.",
       },
       graphicDesign: {
         title: "التصميم الجرافيكي",
